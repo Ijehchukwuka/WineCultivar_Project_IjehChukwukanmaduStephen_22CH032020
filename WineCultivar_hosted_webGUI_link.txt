@@ -1,0 +1,6 @@
+Name:IJEH CHUKWUKANMADU STEPHEN 
+Matric Number:22CH032020 
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application: 
+GitHub repository link: 
